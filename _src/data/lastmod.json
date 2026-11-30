@@ -1,0 +1,142 @@
+{
+  "404.html": {
+    "hash": "c1741064529152f7",
+    "date": "2026-11-14"
+  },
+  "biografia.html": {
+    "hash": "4e1aea8fe92074c5",
+    "date": "2026-11-30"
+  },
+  "contato.html": {
+    "hash": "3e0c535848b2f4fd",
+    "date": "2026-11-25"
+  },
+  "design.html": {
+    "hash": "550601e430d62f19",
+    "date": "2026-11-15"
+  },
+  "en/biografia.html": {
+    "hash": "4909cf09268c0ce2",
+    "date": "2026-11-30"
+  },
+  "en/contato.html": {
+    "hash": "d23a78fbd8b1d565",
+    "date": "2026-11-25"
+  },
+  "en/design.html": {
+    "hash": "9276cb8e2361fc89",
+    "date": "2026-11-15"
+  },
+  "en/experiencia.html": {
+    "hash": "b029cd7a6f47af92",
+    "date": "2026-11-14"
+  },
+  "en/index.html": {
+    "hash": "c32ed9d90c7a047b",
+    "date": "2026-11-25"
+  },
+  "en/metricas.html": {
+    "hash": "743ed219c6401ed8",
+    "date": "2026-11-25"
+  },
+  "en/midia.html": {
+    "hash": "eacf3ed165e25f36",
+    "date": "2026-11-14"
+  },
+  "en/premiacoes.html": {
+    "hash": "d88e40a2b6605f8a",
+    "date": "2026-11-14"
+  },
+  "en/producao.html": {
+    "hash": "41b0d9cc7b8ae403",
+    "date": "2026-11-14"
+  },
+  "en/publicacoes.html": {
+    "hash": "84a8915badcf0ab8",
+    "date": "2026-11-15"
+  },
+  "en/sobre.html": {
+    "hash": "e0edd536f8b5416d",
+    "date": "2026-11-14"
+  },
+  "es/biografia.html": {
+    "hash": "41c45849a530600e",
+    "date": "2026-11-30"
+  },
+  "es/contato.html": {
+    "hash": "a9cc48574e243c72",
+    "date": "2026-11-25"
+  },
+  "es/design.html": {
+    "hash": "5a18069790352f2d",
+    "date": "2026-11-15"
+  },
+  "es/experiencia.html": {
+    "hash": "24888392052bbf8f",
+    "date": "2026-11-14"
+  },
+  "es/index.html": {
+    "hash": "10cbbc8227bed03f",
+    "date": "2026-11-25"
+  },
+  "es/metricas.html": {
+    "hash": "519b90ac63b2fd1a",
+    "date": "2026-11-25"
+  },
+  "es/midia.html": {
+    "hash": "d37d763fbcf0d325",
+    "date": "2026-11-14"
+  },
+  "es/premiacoes.html": {
+    "hash": "887633aea07b6e08",
+    "date": "2026-11-14"
+  },
+  "es/producao.html": {
+    "hash": "270c7988ee9d1bd9",
+    "date": "2026-11-14"
+  },
+  "es/publicacoes.html": {
+    "hash": "95af35ff8260de5d",
+    "date": "2026-11-15"
+  },
+  "es/sobre.html": {
+    "hash": "fa3ebaebf2921de2",
+    "date": "2026-11-14"
+  },
+  "experiencia.html": {
+    "hash": "19eaa5c5d63f3379",
+    "date": "2026-11-14"
+  },
+  "index.html": {
+    "hash": "cc4f0f65c24cbe30",
+    "date": "2026-11-25"
+  },
+  "metricas.html": {
+    "hash": "3ccf289a41a7bb4c",
+    "date": "2026-11-25"
+  },
+  "midia.html": {
+    "hash": "573b8e6b71ea9218",
+    "date": "2026-11-14"
+  },
+  "premiacoes.html": {
+    "hash": "0ce60275c94981dd",
+    "date": "2026-11-14"
+  },
+  "producao.html": {
+    "hash": "3e0f55838aebd731",
+    "date": "2026-11-14"
+  },
+  "publicacoes.html": {
+    "hash": "6843e45149825c0f",
+    "date": "2026-11-15"
+  },
+  "sobre.html": {
+    "hash": "e70d636a957462e8",
+    "date": "2026-11-14"
+  },
+  "vida.html": {
+    "hash": "5973c4f82cc8c08e",
+    "date": "2026-11-14"
+  }
+}

@@ -1,0 +1,7 @@
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+_site/
