@@ -2,7 +2,7 @@
 
 Como o site [floriatan.com.br](https://floriatan.com.br/) é construído: tecnologias, critérios de qualidade, fluxo de geração e organização dos arquivos. Visão geral do projeto no [README](../README.md).
 
-_Conferido com os arquivos do repositório em 14/11/2026._
+_Conferido com os arquivos do repositório em 30/11/2026._
 
 ## Tecnologias
 
@@ -11,7 +11,7 @@ _Conferido com os arquivos do repositório em 14/11/2026._
 - Currículo em PDF com **ReportLab** e **svglib** (`_src/cv_pdf.py`).
 - Hospedagem no **GitHub Pages** (o Jekyll apenas copia os arquivos; ver `_config.yml`) com domínio próprio (`CNAME`).
 - Sem etapa de build no servidor: as páginas geradas são versionadas junto com a fonte, e o GitHub Pages publica o que estiver no branch `main`.
-- Cache: o gerador acrescenta `?v=AAAAMMDD` (data do build) aos CSS das páginas geradas, para que o navegador busque a versão nova após cada publicação. As Ferramentas e a página de desenvolvimento, escritas à mão, não recebem esse sufixo automaticamente; nas Ferramentas, o `app.js` de cada uma leva um `?v=` manual (versão na Assinatura, data no Custom Plate), a atualizar a cada mudança.
+- Cache: o gerador acrescenta `?v=AAAAMMDD` (data do build) aos CSS das páginas geradas, para que o navegador busque a versão nova após cada publicação. As Ferramentas e a página de desenvolvimento, escritas à mão, não recebem esse sufixo automaticamente; nas Ferramentas, o `app.js` de cada uma leva um `?v=` manual (versão na Assinatura, hoje `2.1.0`; data no Custom Plate, hoje `20261114`), a atualizar a cada mudança. Os `style.css` das Ferramentas não levam `?v=`.
 
 ### Qualidade
 
@@ -60,9 +60,9 @@ ferramentas/**  (HTML escrito à mão, fora do gerador) ──▶ publicado como
 | `sitemap.xml` | Gerado automaticamente, com alternativas `hreflang` e `<lastmod>` igual à data real da última mudança de conteúdo de cada página (não a data do build); só as páginas geradas, as Ferramentas não entram |
 | `ferramentas/` | **Ferramentas** (Assinatura de e-mail e Custom Plate publicadas; Fluidodinâmica em desenvolvimento): HTML estático, fora do gerador e sem tradução; usam a mesma base visual (`/css`, `/js`, `/assets`) mais `ferramentas/css/ferramentas.css` e o `style.css` de cada ferramenta, e o mesmo `js/analytics.js`. Ver [`ferramentas/README.md`](../ferramentas/README.md) |
 | `exemplos.html` | Página de desenvolvimento escrita à mão (fora do gerador e do menu), com `Disallow` no `robots.txt` |
-| `_testes/` | Protótipo da página inicial (design v2) e `RELATORIO-DESIGN.md` (auditoria de 28/10/2026); não publicado |
-| `docs/` | Documentação: arquitetura, atualização, design system, histórico e pendências; excluída da publicação no `_config.yml` |
-| `.claude/launch.json` | Configuração do servidor local de visualização (`python -m http.server 8765`); não publicada |
+| `_testes/` | Protótipos não publicados: página inicial (design v2), ideia de abertura com espectro de ICP OES (`hero-icp-oes.html`) e `RELATORIO-DESIGN.md` (auditoria de 28/10/2026) |
+| `docs/` | Documentação: arquitetura, atualização (`UPDATE.md`), design system, histórico e pendências; excluída da publicação no `_config.yml` |
+| `.claude/launch.json` | Configuração do servidor local de visualização (`python -m http.server 8765 --bind 127.0.0.1`); não publicada. A pasta `.claude/` está no `.gitignore`, mas este arquivo continua versionado |
 | `CLAUDE.md` | Instruções para o assistente de código (regras de commits e pull requests); não publicado |
 | `LICENSE` | Licença: todos os direitos reservados (ver a seção [Licença](#licença)) |
 
@@ -86,6 +86,7 @@ floriatanscosta.github.io/
 ├── _src/                       # fonte (não publicada)
 │   ├── data/
 │   │   ├── cv.json
+│   │   ├── lastmod.json        # gerado pelo build.py
 │   │   ├── media.json
 │   │   ├── publications.json
 │   │   └── site.json
@@ -96,9 +97,10 @@ floriatanscosta.github.io/
 │   │   └── pt/                 # 13 páginas (inclui 404 e vida)
 │   ├── build.py
 │   └── cv_pdf.py
-├── _testes/                    # protótipo da página inicial e auditoria de design (não publicado)
+├── _testes/                    # protótipos e auditoria de design (não publicado)
 │   ├── css/                    # home-v2.css, tokens-v2.css
-│   ├── index.html
+│   ├── hero-icp-oes.html       # ideia de abertura com espectro de ICP OES
+│   ├── index.html              # página inicial, design v2
 │   └── RELATORIO-DESIGN.md
 ├── assets/
 │   ├── _docs/License.txt       # aviso que remete ao LICENSE da raiz
@@ -121,18 +123,18 @@ floriatanscosta.github.io/
 │   └── vida.css
 ├── docs/                       # documentação (não publicada)
 │   ├── arquitetura.md          # este arquivo
-│   ├── atualizacao.md          # como atualizar, gerar e publicar
 │   ├── CHANGELOG.md            # histórico de alterações
 │   ├── design.md               # design system
-│   └── PENDENCIAS.md           # feito, ideias, dados a conferir
+│   ├── PENDENCIAS.md           # feito, ideias, dados a conferir
+│   └── UPDATE.md               # como atualizar, gerar e publicar
 ├── en/                         # páginas geradas em inglês
 ├── es/                         # páginas geradas em espanhol
 ├── ferramentas/                # Ferramentas (HTML estático, ver ferramentas/README.md)
 │   ├── _fluidodinamica/        # calculadora em desenvolvimento (não publicada)
 │   ├── _modelo/                # ponto de partida para uma ferramenta nova (não publicado)
-│   ├── assinatura/             # index.html, app.js, style.css, cover.png, README.md, assets/
+│   ├── assinatura/             # index.html, app.js, style.css, cover.png, README.md, assets/ (ícones e logos PNG)
 │   ├── css/ferramentas.css     # estilos comuns das Ferramentas
-│   ├── plate/                  # Custom Plate, idem (assets/slide.svg)
+│   ├── plate/                  # Custom Plate, mesma estrutura (assets/slide.svg)
 │   ├── index.html, sobre.html, aviso.html
 │   ├── CHANGELOG.md            # histórico das Ferramentas (não publicado)
 │   └── README.md               # (não publicado)
@@ -166,7 +168,7 @@ Página de desenvolvimento (não indexada, fora do menu): `exemplos.html`, a ún
 O GitHub Pages publica o conteúdo do branch `main`, com estas exceções:
 
 - pastas e arquivos iniciados por `_` ou `.` (`_src/`, `_testes/`, `assets/_docs/`, `ferramentas/_modelo/`, `ferramentas/_fluidodinamica/`, `.claude/`), ignorados pelo Jekyll;
-- os itens da lista `exclude` do `_config.yml`: `README.md`, `CLAUDE.md`, `docs/`, `LICENSE` e os README e CHANGELOG de `ferramentas/`.
+- os itens da lista `exclude` do `_config.yml`: `README.md`, `CLAUDE.md`, `docs/`, `ideias/` (reservada para protótipos; hoje não existe), `LICENSE`, `.gitignore`, o `README.md` e o `CHANGELOG.md` de `ferramentas/`, o `README.md` de cada ferramenta (`ferramentas/*/README.md`) e arquivos de sistema e de Node (`node_modules/`, `package*.json`, `.DS_Store`, `Thumbs.db`).
 
 Atenção: o GitHub Pages converte em página **qualquer** arquivo `.md`, mesmo sem cabeçalho YAML. Todo Markdown novo fora de `docs/` e de pastas com `_` precisa entrar no `exclude` (até 14/11/2026 o `CLAUDE.md` aparecia em `floriatan.com.br/CLAUDE.html`).
 Os arquivos não publicados continuam visíveis no GitHub, porque o repositório é público.
