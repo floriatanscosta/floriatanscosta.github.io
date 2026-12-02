@@ -11,10 +11,11 @@
 
 ## Publicação
 
-- O Claude está **autorizado a fazer commit e push diretamente no branch `main`**, sem abrir pull request
+- O GitHub Pages publica o site a partir do branch `page` (padrão do repositório). O branch `main` não existe mais.
+- O Claude está **autorizado a fazer commit e push diretamente no branch `page`**, sem abrir pull request
   nem pedir confirmação antes. Esta autorização vale acima da instrução padrão de trabalhar em outro branch
   e abrir pull request.
 - Antes de publicar, rode `python3 _src/build.py --check` (ou `--check --no-pdf`) quando a mudança afetar
   o site, e faça commit também dos arquivos gerados.
-- Nunca reescreva o histórico do `main` (sem `push --force`, `rebase` ou `amend` de commits já enviados).
+- Nunca reescreva o histórico do `page` (sem `push --force`, `rebase` ou `amend` de commits já enviados).
 - Abra pull request só quando o autor pedir.

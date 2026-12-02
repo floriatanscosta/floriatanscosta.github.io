@@ -13,7 +13,7 @@ Passo a passo para editar dados e páginas, gerar o site e publicar, e as conven
      `cv.json`, `publications.json` e `media.json`, sem foto. O rodapé traz a data de geração e a data da última alteração desses
      arquivos. Requer o ReportLab e a svglib (ícones e logotipo), instalados uma única vez com `pip install reportlab svglib`. Sem eles, o build avisa e
      gera só as páginas; para pular os PDFs de propósito, use `python3 _src/build.py --check --no-pdf`.
-3. Faça commit dos arquivos gerados e da fonte, e envie ao GitHub. O GitHub Pages publica automaticamente.
+3. Faça commit dos arquivos gerados e da fonte, e envie ao GitHub no branch `page`. O GitHub Pages publica automaticamente a partir dele.
    Para conferir antes, sirva o site localmente com `python3 -m http.server 8765` na raiz e abra `http://localhost:8765/`.
 
 > Não edite diretamente os `.html` gerados (raiz, `/en` e `/es`): eles são sobrescritos pelo gerador.

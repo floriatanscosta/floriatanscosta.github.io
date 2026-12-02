@@ -1,5 +1,8 @@
 # Histórico de alterações
 
+## 2026-12-02 — Publicação pelo branch `page`
+- O GitHub Pages passou a publicar a partir do branch `page`, no lugar do `main`, que deixou de existir. `CLAUDE.md`, `docs/arquitetura.md` e `docs/UPDATE.md` atualizados. O repositório legado `floriatanscosta/web` continua no `main`.
+
 ## 2026-11-15 — Arte animada, bordas, sitemap com datas reais
 - **Página inicial:** removido o cargo atual (`.now-pill`, bloco `{{current}}` e seus estilos). A arte passou a ser `assets/svg/fundo-animado.svg`, com órbitas girando, elétrons percorrendo os anéis e partículas flutuando (parada com `prefers-reduced-motion`).
 - **Bordas no hover:** saíram as bordas coloridas de `.profile-pills`, `.nav-card`, `.page-toc` (agora com fundo `--surface-2`), atalhos da página Design, capítulos e fotos da Vida, cartões de Premiações e das Ferramentas. Botões contornados mantêm a borda no hover, num tom mais claro.

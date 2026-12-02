@@ -10,7 +10,7 @@ _Conferido com os arquivos do repositório em 30/11/2026._
 - Gerador em **Python 3** (`_src/build.py`, só a biblioteca padrão).
 - Currículo em PDF com **ReportLab** e **svglib** (`_src/cv_pdf.py`).
 - Hospedagem no **GitHub Pages** (o Jekyll apenas copia os arquivos; ver `_config.yml`) com domínio próprio (`CNAME`).
-- Sem etapa de build no servidor: as páginas geradas são versionadas junto com a fonte, e o GitHub Pages publica o que estiver no branch `main`.
+- Sem etapa de build no servidor: as páginas geradas são versionadas junto com a fonte, e o GitHub Pages publica o que estiver no branch `page`.
 - Cache: o gerador acrescenta `?v=AAAAMMDD` (data do build) aos CSS das páginas geradas, para que o navegador busque a versão nova após cada publicação. As Ferramentas e a página de desenvolvimento, escritas à mão, não recebem esse sufixo automaticamente; nas Ferramentas, o `app.js` de cada uma leva um `?v=` manual (versão na Assinatura, hoje `2.1.0`; data no Custom Plate, hoje `20261114`), a atualizar a cada mudança. Os `style.css` das Ferramentas não levam `?v=`.
 
 ### Qualidade
@@ -165,7 +165,7 @@ Página de desenvolvimento (não indexada, fora do menu): `exemplos.html`, a ún
 
 ## O que é publicado
 
-O GitHub Pages publica o conteúdo do branch `main`, com estas exceções:
+O GitHub Pages publica o conteúdo do branch `page` (padrão do repositório), com estas exceções:
 
 - pastas e arquivos iniciados por `_` ou `.` (`_src/`, `_testes/`, `assets/_docs/`, `ferramentas/_modelo/`, `ferramentas/_fluidodinamica/`, `.claude/`), ignorados pelo Jekyll;
 - os itens da lista `exclude` do `_config.yml`: `README.md`, `CLAUDE.md`, `docs/`, `ideias/` (reservada para protótipos; hoje não existe), `LICENSE`, `.gitignore`, o `README.md` e o `CHANGELOG.md` de `ferramentas/`, o `README.md` de cada ferramenta (`ferramentas/*/README.md`) e arquivos de sistema e de Node (`node_modules/`, `package*.json`, `.DS_Store`, `Thumbs.db`).
