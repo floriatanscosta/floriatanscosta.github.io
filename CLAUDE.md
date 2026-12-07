@@ -1,6 +1,6 @@
 # Instruções para o Claude
 
-- O link de indentificador do lattes mudou, agora é assim: https://busca-cv-lattes.cnpq.br/curriculo/%3Cidentificador%3E
+- O link de identificador do lattes mudou, agora é assim: https://busca-cv-lattes.cnpq.br/curriculo/%3Cidentificador%3E
 
 ## Publicação
 
