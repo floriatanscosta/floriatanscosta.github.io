@@ -15,7 +15,7 @@
   // As imagens ficam como LEGADO no repositório floriatanscosta/web (components/assinatura/assets/);
   // ferramentas/assinatura/assets/ guarda uma cópia. Não renomeie nem mova os arquivos de lá e mantenha
   // aquele repositório público. (components/gerador/, também lá, guarda as imagens das assinaturas até a 2.0.1.)
-  var IMG_URL = 'https://raw.githubusercontent.com/floriatanscosta/web/main/components/assinatura/assets/';
+  var IMG_URL = 'https://raw.githubusercontent.com/floriatanscosta/web/page/components/assinatura/assets/';
   // Logos com fundo branco (legíveis também no modo escuro dos clientes de e-mail).
   // Os logo-N.png transparentes continuam no repositório: assinaturas antigas usam esses arquivos.
   var LOGOS = {
